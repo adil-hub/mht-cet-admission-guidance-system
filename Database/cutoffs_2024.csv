@@ -1,0 +1,384 @@
+CollegeID,Branch,Category,Gender,Round,Year,Cutoff
+7,Civil Engineering,OPEN,All,1,2024,88.5013511
+7,Civil Engineering,SC,All,1,2024,77.8445199
+7,Civil Engineering,ST,All,1,2024,65.8812284
+7,Civil Engineering,OBC,All,1,2024,85.3822102
+7,Civil Engineering,EWS,All,1,2024,75.3516004
+7,Civil Engineering,TFWS,All,1,2024,85.5352459
+7,Civil Engineering,EWS,All,1,2024,66.1855163
+8,Civil Engineering,OPEN,All,1,2024,88.5551879
+8,Civil Engineering,SC,All,1,2024,80.7840564
+8,Civil Engineering,ST,All,1,2024,63.5258359
+8,Civil Engineering,OBC,All,1,2024,85.9711131
+8,Civil Engineering,EWS,All,1,2024,85.2662319
+8,Civil Engineering,TFWS,All,1,2024,89.1373005
+8,Civil Engineering,EWS,All,1,2024,83.5013309
+8,Computer Science and Engineering,OPEN,All,1,2024,97.3975823
+8,Computer Science and Engineering,SC,All,1,2024,92.9153295
+8,Computer Science and Engineering,ST,All,1,2024,78.1973837
+8,Computer Science and Engineering,OBC,All,1,2024,97.0583395
+8,Computer Science and Engineering,EWS,All,1,2024,96.2756986
+8,Computer Science and Engineering,TFWS,All,1,2024,98.5949295
+8,Computer Science and Engineering,EWS,All,1,2024,95.9986676
+19,Information Technology,OPEN,All,1,2024,95.3015716
+19,Information Technology,SC,All,1,2024,90.8626784
+19,Information Technology,ST,All,1,2024,63.5258359
+19,Information Technology,OBC,All,1,2024,95.1961436
+19,Information Technology,EWS,All,1,2024,94.7573875
+19,Information Technology,TFWS,All,1,2024,95.6863888
+19,Information Technology,EWS,All,1,2024,94.689576
+22,Civil Engineering,OPEN,All,1,2024,98.3309085
+22,Civil Engineering,SC,All,1,2024,93.4557596
+22,Civil Engineering,ST,All,1,2024,83.5369475
+22,Civil Engineering,OBC,All,1,2024,97.7676159
+22,Civil Engineering,EWS,All,1,2024,96.3738709
+22,Civil Engineering,TFWS,All,1,2024,97.9793081
+22,Civil Engineering,EWS,All,1,2024,96.8688845
+22,Computer Engineering,OPEN,All,1,2024,99.9641545
+22,Computer Engineering,SC,All,1,2024,99.3776269
+22,Computer Engineering,ST,All,1,2024,96.7627992
+22,Computer Engineering,OBC,All,1,2024,99.9034587
+22,Computer Engineering,EWS,All,1,2024,99.7826622
+22,Computer Engineering,TFWS,All,1,2024,99.9408384
+22,Computer Engineering,EWS,All,1,2024,99.8213098
+22,Information Technology,OPEN,All,1,2024,99.9197093
+22,Information Technology,SC,All,1,2024,99.0400668
+22,Information Technology,ST,All,1,2024,95.5117816
+22,Information Technology,OBC,All,1,2024,99.7548103
+22,Information Technology,EWS,All,1,2024,99.5532662
+22,Information Technology,TFWS,All,1,2024,99.87006
+22,Information Technology,EWS,All,1,2024,99.7239669
+22,Electrical Engineering,OPEN,All,1,2024,99.3618088
+22,Electrical Engineering,SC,All,1,2024,96.7466861
+22,Electrical Engineering,ST,All,1,2024,86.8244074
+22,Electrical Engineering,OBC,All,1,2024,99.1278953
+22,Electrical Engineering,EWS,All,1,2024,98.0817663
+22,Electrical Engineering,TFWS,All,1,2024,99.2536701
+22,Electrical Engineering,EWS,All,1,2024,98.6187719
+22,Electronics and Telecommunication Engg,OPEN,All,1,2024,99.7239669
+22,Electronics and Telecommunication Engg,SC,All,1,2024,97.888875
+22,Electronics and Telecommunication Engg,ST,All,1,2024,92.8098753
+22,Electronics and Telecommunication Engg,OBC,All,1,2024,99.5366194
+22,Electronics and Telecommunication Engg,EWS,All,1,2024,99.2159715
+22,Electronics and Telecommunication Engg,TFWS,All,1,2024,99.7811916
+22,Electronics and Telecommunication Engg,EWS,All,1,2024,99.3949682
+22,Mechanical Engineering,OPEN,All,1,2024,99.2311848
+22,Mechanical Engineering,SC,All,1,2024,96.3258356
+22,Mechanical Engineering,ST,All,1,2024,88.7353399
+22,Mechanical Engineering,OBC,All,1,2024,98.8077918
+22,Mechanical Engineering,EWS,All,1,2024,98.0682186
+22,Mechanical Engineering,TFWS,All,1,2024,99.0119265
+22,Mechanical Engineering,EWS,All,1,2024,97.8143197
+22,Production Engineering[Sandwich],OPEN,All,1,2024,98.3335411
+22,Production Engineering[Sandwich],SC,All,1,2024,92.2260059
+22,Production Engineering[Sandwich],ST,All,1,2024,70.6178643
+22,Production Engineering[Sandwich],OBC,All,1,2024,97.4426768
+22,Production Engineering[Sandwich],EWS,All,1,2024,94.46635
+22,Production Engineering[Sandwich],TFWS,All,1,2024,96.761588
+22,Production Engineering[Sandwich],EWS,All,1,2024,94.5541467
+22,Textile Technology,OPEN,All,1,2024,96.5964131
+22,Textile Technology,SC,All,1,2024,89.778798
+22,Textile Technology,ST,All,1,2024,52.9935209
+22,Textile Technology,OBC,All,1,2024,95.649143
+22,Textile Technology,EWS,All,1,2024,93.1131822
+22,Textile Technology,TFWS,All,1,2024,96.6700602
+22,Textile Technology,EWS,All,1,2024,92.3371011
+5,Information Technology,OPEN,All,1,2024,84.3938885
+5,Information Technology,SC,All,1,2024,74.1162962
+5,Information Technology,ST,All,1,2024,55.3559436
+5,Information Technology,OBC,All,1,2024,81.9801476
+5,Information Technology,EWS,All,1,2024,82.6959019
+5,Information Technology,TFWS,All,1,2024,88.6997043
+5,Information Technology,EWS,All,1,2024,65.722735
+24,Information Technology,OPEN,All,1,2024,96.5413029
+24,Information Technology,SC,All,1,2024,92.8306497
+24,Information Technology,ST,All,1,2024,76.1358545
+24,Information Technology,OBC,All,1,2024,95.8528758
+24,Information Technology,EWS,All,1,2024,95.507349
+24,Information Technology,TFWS,All,1,2024,97.2978705
+26,Computer Science and Engineering,OPEN,All,1,2024,95.033389
+26,Computer Science and Engineering,SC,All,1,2024,92.2260059
+26,Computer Science and Engineering,ST,All,1,2024,79.4055287
+26,Computer Science and Engineering,OBC,All,1,2024,94.7536895
+26,Computer Science and Engineering,EWS,All,1,2024,88.7353399
+26,Computer Science and Engineering,TFWS,All,1,2024,96.6529259
+9,Computer Engineering,OPEN,All,1,2024,92.33546
+9,Computer Engineering,SC,All,1,2024,86.2308451
+9,Computer Engineering,ST,All,1,2024,67.6158803
+9,Computer Engineering,OBC,All,1,2024,92.1947909
+9,Computer Engineering,EWS,All,1,2024,86.6547892
+9,Computer Engineering,TFWS,All,1,2024,94.0242686
+9,Computer Engineering,EWS,All,1,2024,85.8632396
+10,Civil Engineering,OPEN,All,1,2024,92.8098753
+10,Civil Engineering,SC,All,1,2024,80.003358
+10,Civil Engineering,ST,All,1,2024,60.1291862
+10,Civil Engineering,OBC,All,1,2024,90.3847828
+10,Civil Engineering,EWS,All,1,2024,91.5509861
+10,Civil Engineering,TFWS,All,1,2024,94.5227112
+10,Civil Engineering,EWS,All,1,2024,86.7139959
+10,Information Technology,OPEN,All,1,2024,97.1866689
+10,Information Technology,SC,All,1,2024,91.6093015
+10,Information Technology,ST,All,1,2024,76.1358545
+10,Information Technology,OBC,All,1,2024,96.5185052
+10,Information Technology,EWS,All,1,2024,96.5111495
+10,Information Technology,TFWS,All,1,2024,97.6886302
+10,Information Technology,EWS,All,1,2024,95.7154137
+10,Electronics and Telecommunication Engg,OPEN,All,1,2024,95.5827675
+10,Electronics and Telecommunication Engg,SC,All,1,2024,88.5013511
+10,Electronics and Telecommunication Engg,ST,All,1,2024,66.8404462
+10,Electronics and Telecommunication Engg,OBC,All,1,2024,95.0167998
+10,Electronics and Telecommunication Engg,EWS,All,1,2024,95.4078524
+10,Electronics and Telecommunication Engg,TFWS,All,1,2024,90.0724101
+10,Mechanical Engineering,OPEN,All,1,2024,94.115178
+10,Mechanical Engineering,SC,All,1,2024,84.5114907
+10,Mechanical Engineering,ST,All,1,2024,16.3513698
+10,Mechanical Engineering,OBC,All,1,2024,91.5400668
+10,Mechanical Engineering,EWS,All,1,2024,93.4923537
+10,Mechanical Engineering,TFWS,All,1,2024,95.96572
+10,Mechanical Engineering,EWS,All,1,2024,88.7353399
+25,Civil Engineering,OPEN,All,1,2024,96.7460416
+25,Civil Engineering,SC,All,1,2024,90.5124049
+25,Civil Engineering,ST,All,1,2024,79.0646435
+25,Civil Engineering,OBC,All,1,2024,95.7445909
+25,Civil Engineering,EWS,All,1,2024,96.0627006
+25,Civil Engineering,TFWS,All,1,2024,97.0696299
+25,Civil Engineering,EWS,All,1,2024,95.1653374
+25,Civil Engineering,OPEN,All,1,2024,98.1506878
+25,Civil Engineering,SC,All,1,2024,94.163061
+25,Civil Engineering,ST,All,1,2024,56.5649954
+25,Civil Engineering,OBC,All,1,2024,97.6644641
+25,Civil Engineering,EWS,All,1,2024,97.9679189
+25,Information Technology,OPEN,All,1,2024,99.156313
+25,Information Technology,SC,All,1,2024,96.4315718
+25,Information Technology,ST,All,1,2024,86.8553381
+25,Information Technology,OBC,All,1,2024,99.1068447
+25,Information Technology,EWS,All,1,2024,98.9444814
+25,Information Technology,TFWS,All,1,2024,99.2276696
+25,Information Technology,EWS,All,1,2024,98.8077918
+25,Information Technology,OPEN,All,1,2024,98.8801555
+25,Information Technology,SC,All,1,2024,95.5544287
+25,Information Technology,ST,All,1,2024,80.4298831
+25,Information Technology,OBC,All,1,2024,98.8209939
+25,Information Technology,EWS,All,1,2024,98.7615842
+25,Information Technology,EWS,All,1,2024,98.35843
+25,Electronics Engineering,OPEN,All,1,2024,98.7367021
+25,Electronics Engineering,SC,All,1,2024,93.9913601
+25,Electronics Engineering,ST,All,1,2024,70.889365
+25,Electronics Engineering,OBC,All,1,2024,98.4634805
+25,Electronics Engineering,EWS,All,1,2024,98.4265442
+25,Electronics Engineering,TFWS,All,1,2024,98.7478497
+25,Electronics Engineering,EWS,All,1,2024,98.167387
+25,Mechanical Engineering,OPEN,All,1,2024,97.714849
+25,Mechanical Engineering,SC,All,1,2024,92.1947909
+25,Mechanical Engineering,ST,All,1,2024,76.2466193
+25,Mechanical Engineering,OBC,All,1,2024,97.5067159
+25,Mechanical Engineering,EWS,All,1,2024,97.1295005
+25,Mechanical Engineering,TFWS,All,1,2024,98.2339153
+25,Mechanical Engineering,EWS,All,1,2024,96.3500312
+25,Mechanical Engineering,OPEN,All,1,2024,98.7117151
+25,Mechanical Engineering,SC,All,1,2024,95.2642117
+25,Mechanical Engineering,ST,All,1,2024,77.8250739
+25,Mechanical Engineering,OBC,All,1,2024,98.574101
+25,Mechanical Engineering,EWS,All,1,2024,98.4966052
+25,Mechanical Engineering,EWS,All,1,2024,97.9719902
+17,Artificial Intelligence and Machine Learning,OPEN,All,1,2024,94.163061
+17,Artificial Intelligence and Machine Learning,SC,All,1,2024,87.1298889
+17,Artificial Intelligence and Machine Learning,ST,All,1,2024,28.7003692
+17,Artificial Intelligence and Machine Learning,OBC,All,1,2024,93.9721727
+17,Artificial Intelligence and Machine Learning,EWS,All,1,2024,93.284975
+17,Artificial Intelligence and Machine Learning,TFWS,All,1,2024,87.2784734
+12,Civil Engineering,OPEN,All,1,2024,84.524207
+12,Civil Engineering,SC,All,1,2024,68.9053056
+12,Civil Engineering,ST,All,1,2024,36.9291471
+12,Civil Engineering,OBC,All,1,2024,78.9120215
+12,Civil Engineering,EWS,All,1,2024,77.7634641
+12,Civil Engineering,TFWS,All,1,2024,87.0844527
+12,Civil Engineering,EWS,All,1,2024,70.5215521
+15,Civil Engineering,OPEN,All,1,2024,88.1925789
+15,Civil Engineering,SC,All,1,2024,71.7682877
+15,Civil Engineering,ST,All,1,2024,60.2294112
+15,Civil Engineering,OBC,All,1,2024,83.5013309
+15,Civil Engineering,EWS,All,1,2024,83.8465891
+15,Civil Engineering,TFWS,All,1,2024,90.2977118
+15,Civil Engineering,EWS,All,1,2024,66.4751458
+15,Computer Science and Engineering(Artificial Intelligence and Machine Learning),OPEN,All,1,2024,95.4728747
+15,Computer Science and Engineering(Artificial Intelligence and Machine Learning),SC,All,1,2024,91.7849899
+15,Computer Science and Engineering(Artificial Intelligence and Machine Learning),ST,All,1,2024,62.795808
+15,Computer Science and Engineering(Artificial Intelligence and Machine Learning),OBC,All,1,2024,95.2773852
+15,Computer Science and Engineering(Artificial Intelligence and Machine Learning),EWS,All,1,2024,94.0242686
+15,Computer Science and Engineering(Artificial Intelligence and Machine Learning),TFWS,All,1,2024,96.3476712
+15,Computer Science and Engineering(Artificial Intelligence and Machine Learning),EWS,All,1,2024,90.8331157
+16,Civil Engineering,OPEN,All,1,2024,95.2921536
+16,Civil Engineering,SC,All,1,2024,87.1564824
+16,Civil Engineering,ST,All,1,2024,72.7750912
+16,Civil Engineering,OBC,All,1,2024,93.9014758
+16,Civil Engineering,EWS,All,1,2024,93.6359026
+16,Civil Engineering,TFWS,All,1,2024,95.7198609
+16,Civil Engineering,EWS,All,1,2024,87.4749583
+16,Computer Engineering,OPEN,All,1,2024,98.1913455
+16,Computer Engineering,SC,All,1,2024,94.7573875
+16,Computer Engineering,ST,All,1,2024,78.4507504
+16,Computer Engineering,OBC,All,1,2024,97.9963795
+16,Computer Engineering,EWS,All,1,2024,97.7253043
+16,Computer Engineering,EWS,All,1,2024,97.1906085
+11,Artificial Intelligence and Data Science,OPEN,All,1,2024,89.3223371
+11,Artificial Intelligence and Data Science,SC,All,1,2024,82.7820291
+11,Artificial Intelligence and Data Science,OBC,All,1,2024,88.2040568
+11,Artificial Intelligence and Data Science,EWS,All,1,2024,89.1945571
+11,Artificial Intelligence and Data Science,TFWS,All,1,2024,91.6345444
+11,Artificial Intelligence and Data Science,EWS,All,1,2024,78.5613347
+13,Robotics and Automation,OPEN,All,1,2024,80.2743712
+13,Robotics and Automation,SC,All,1,2024,52.5184688
+13,Robotics and Automation,OBC,All,1,2024,67.8622856
+13,Robotics and Automation,EWS,All,1,2024,75.1972801
+13,Robotics and Automation,TFWS,All,1,2024,87.920678
+13,Robotics and Automation,EWS,All,1,2024,72.7750912
+13,Computer Engineering,OPEN,All,1,2024,93.2547779
+13,Computer Engineering,SC,All,1,2024,83.5369475
+13,Computer Engineering,OBC,All,1,2024,91.491173
+13,Computer Engineering,EWS,All,1,2024,92.9153295
+13,Computer Engineering,TFWS,All,1,2024,96.2034445
+13,Computer Engineering,EWS,All,1,2024,90.8331157
+13,Electrical Engineering,OPEN,All,1,2024,84.5114907
+13,Electrical Engineering,SC,All,1,2024,71.3988776
+13,Electrical Engineering,OBC,All,1,2024,80.7840564
+13,Electrical Engineering,EWS,All,1,2024,84.1907754
+13,Electrical Engineering,TFWS,All,1,2024,90.1066152
+13,Electrical Engineering,EWS,All,1,2024,80.3003309
+13,Computer Science and Information Technology,OPEN,All,1,2024,92.3221052
+13,Computer Science and Information Technology,SC,All,1,2024,81.4024523
+13,Computer Science and Information Technology,ST,All,1,2024,54.0859766
+13,Computer Science and Information Technology,OBC,All,1,2024,90.3847828
+13,Computer Science and Information Technology,EWS,All,1,2024,92.2260059
+13,Computer Science and Information Technology,TFWS,All,1,2024,95.2915264
+13,Computer Science and Information Technology,EWS,All,1,2024,89.1373005
+20,Electrical Engineering,OPEN,All,1,2024,75.3516004
+20,Electrical Engineering,SC,All,1,2024,65.5509182
+20,Electrical Engineering,OBC,All,1,2024,70.5008347
+20,Electrical Engineering,EWS,All,1,2024,75.2159961
+20,Electrical Engineering,TFWS,All,1,2024,83.5380246
+20,Electrical Engineering,EWS,All,1,2024,35.3791065
+4,Artificial Intelligence (AI) and Data Science,OPEN,All,1,2024,88.890236
+4,Artificial Intelligence (AI) and Data Science,SC,All,1,2024,68.9053056
+4,Artificial Intelligence (AI) and Data Science,OBC,All,1,2024,87.3711769
+4,Artificial Intelligence (AI) and Data Science,EWS,All,1,2024,88.1886477
+4,Artificial Intelligence (AI) and Data Science,TFWS,All,1,2024,93.8492553
+4,Artificial Intelligence (AI) and Data Science,EWS,All,1,2024,87.8152279
+3,Computer Science and Engineering,OPEN,All,1,2024,88.1925789
+3,Computer Science and Engineering,SC,All,1,2024,75.5247196
+3,Computer Science and Engineering,ST,All,1,2024,1.7106294
+3,Computer Science and Engineering,OBC,All,1,2024,85.0982359
+3,Computer Science and Engineering,EWS,All,1,2024,87.4969245
+3,Computer Science and Engineering,TFWS,All,1,2024,91.5509861
+3,Computer Science and Engineering,EWS,All,1,2024,81.7098306
+14,Computer Science and Business Systems,OPEN,All,1,2024,90.8331157
+14,Computer Science and Business Systems,SC,All,1,2024,80.7840564
+14,Computer Science and Business Systems,OBC,All,1,2024,89.1051648
+14,Computer Science and Business Systems,EWS,All,1,2024,90.3485031
+14,Computer Science and Business Systems,TFWS,All,1,2024,93.5406895
+14,Computer Science and Business Systems,EWS,All,1,2024,83.6467428
+14,Electrical Engineering,OPEN,All,1,2024,88.0535835
+14,Electrical Engineering,SC,All,1,2024,73.4468855
+14,Electrical Engineering,OBC,All,1,2024,85.0743746
+14,Electrical Engineering,EWS,All,1,2024,88.0209851
+14,Electrical Engineering,TFWS,All,1,2024,93.0070517
+14,Electrical Engineering,EWS,All,1,2024,85.5352459
+14,Computer Science and Engineering(Artificial Intelligence and Machine Learning),OPEN,All,1,2024,93.9032684
+14,Computer Science and Engineering(Artificial Intelligence and Machine Learning),SC,All,1,2024,85.3822102
+14,Computer Science and Engineering(Artificial Intelligence and Machine Learning),OBC,All,1,2024,91.8585895
+14,Computer Science and Engineering(Artificial Intelligence and Machine Learning),EWS,All,1,2024,93.1282478
+14,Computer Science and Engineering(Artificial Intelligence and Machine Learning),TFWS,All,1,2024,95.8373747
+14,Computer Science and Engineering(Artificial Intelligence and Machine Learning),EWS,All,1,2024,90.6756878
+21,Computer Science and Engineering,OPEN,All,1,2024,83.5013309
+21,Computer Science and Engineering,SC,All,1,2024,67.5033807
+21,Computer Science and Engineering,OBC,All,1,2024,76.1358545
+21,Computer Science and Engineering,EWS,All,1,2024,82.7820291
+21,Computer Science and Engineering,TFWS,All,1,2024,89.2835379
+21,Computer Science and Engineering,EWS,All,1,2024,75.0114283
+18,Artificial Intelligence (AI) and Data Science,OPEN,All,1,2024,99.5636454
+18,Artificial Intelligence (AI) and Data Science,SC,All,1,2024,97.7253043
+18,Artificial Intelligence (AI) and Data Science,ST,All,1,2024,90.8909574
+18,Artificial Intelligence (AI) and Data Science,OBC,All,1,2024,99.5366194
+18,Artificial Intelligence (AI) and Data Science,EWS,All,1,2024,99.3331717
+18,Artificial Intelligence (AI) and Data Science,TFWS,All,1,2024,99.6492563
+18,Artificial Intelligence (AI) and Data Science,EWS,All,1,2024,99.1773309
+18,Electronics and Computer Engineering,OPEN,All,1,2024,99.4532554
+18,Electronics and Computer Engineering,SC,All,1,2024,97.2109533
+18,Electronics and Computer Engineering,ST,All,1,2024,90.3308397
+18,Electronics and Computer Engineering,OBC,All,1,2024,99.3392345
+18,Electronics and Computer Engineering,EWS,All,1,2024,98.9318718
+18,Electronics and Computer Engineering,TFWS,All,1,2024,99.4940056
+18,Electronics and Computer Engineering,EWS,All,1,2024,99.0798896
+6,Robotics and Automation,OPEN,All,1,2024,94.8378933
+6,Robotics and Automation,SC,All,1,2024,88.1886477
+6,Robotics and Automation,ST,All,1,2024,32.0977394
+6,Robotics and Automation,OBC,All,1,2024,93.9032684
+6,Robotics and Automation,EWS,All,1,2024,94.1387762
+6,Robotics and Automation,TFWS,All,1,2024,95.4632721
+6,Robotics and Automation,EWS,All,1,2024,91.5400668
+1,Instrumentation and Control Engineering,OPEN,All,1,2024,94.4433332
+1,Instrumentation and Control Engineering,SC,All,1,2024,86.2190813
+1,Instrumentation and Control Engineering,ST,All,1,2024,21.472809
+1,Instrumentation and Control Engineering,OBC,All,1,2024,92.9711565
+1,Instrumentation and Control Engineering,EWS,All,1,2024,91.1978661
+1,Instrumentation and Control Engineering,TFWS,All,1,2024,94.8378933
+1,Instrumentation and Control Engineering,EWS,All,1,2024,87.4495947
+1,Computer Science and Engineering(Artificial Intelligence and Machine Learning),OPEN,All,1,2024,98.3388982
+1,Computer Science and Engineering(Artificial Intelligence and Machine Learning),SC,All,1,2024,93.9958778
+1,Computer Science and Engineering(Artificial Intelligence and Machine Learning),ST,All,1,2024,78.1973837
+1,Computer Science and Engineering(Artificial Intelligence and Machine Learning),OBC,All,1,2024,98.1506878
+1,Computer Science and Engineering(Artificial Intelligence and Machine Learning),EWS,All,1,2024,97.4418041
+1,Computer Science and Engineering(Artificial Intelligence and Machine Learning),TFWS,All,1,2024,98.4474421
+23,Information Technology,OPEN,All,1,2024,91.9365609
+23,Information Technology,SC,All,1,2024,85.3426422
+23,Information Technology,OBC,All,1,2024,91.6275203
+23,Information Technology,EWS,All,1,2024,91.7849899
+23,Information Technology,TFWS,All,1,2024,93.0771189
+23,Information Technology,EWS,All,1,2024,84.5942451
+23,Electronics and Telecommunication Engg,OPEN,All,1,2024,87.5123219
+23,Electronics and Telecommunication Engg,SC,All,1,2024,76.7300255
+23,Electronics and Telecommunication Engg,OBC,All,1,2024,86.8553381
+23,Electronics and Telecommunication Engg,EWS,All,1,2024,87.4495947
+23,Electronics and Telecommunication Engg,TFWS,All,1,2024,92.7090329
+23,Electronics and Telecommunication Engg,EWS,All,1,2024,80.0615027
+27,Information Technology,OPEN,All,1,2024,85.9343121
+27,Information Technology,SC,All,1,2024,76.4789025
+27,Information Technology,OBC,All,1,2024,85.2125768
+27,Information Technology,EWS,All,1,2024,84.5731157
+27,Information Technology,TFWS,All,1,2024,87.5899987
+27,Information Technology,EWS,All,1,2024,70.4092512
+2,Civil Engineering,OPEN,All,1,2024,98.4718166
+2,Civil Engineering,SC,All,1,2024,94.2401197
+2,Civil Engineering,ST,All,1,2024,86.9353148
+2,Civil Engineering,OBC,All,1,2024,98.0509496
+2,Civil Engineering,EWS,All,1,2024,97.7963272
+2,Civil Engineering,TFWS,All,1,2024,98.4844069
+2,Civil Engineering,EWS,All,1,2024,97.4012008
+2,Robotics and Artificial Intelligence,OPEN,All,1,2024,99.7949643
+2,Robotics and Artificial Intelligence,SC,All,1,2024,98.4469443
+2,Robotics and Artificial Intelligence,ST,All,1,2024,95.70302
+2,Robotics and Artificial Intelligence,OBC,All,1,2024,99.7755891
+2,Robotics and Artificial Intelligence,EWS,All,1,2024,99.5636454
+2,Robotics and Artificial Intelligence,TFWS,All,1,2024,99.7709341
+2,Robotics and Artificial Intelligence,EWS,All,1,2024,99.4188513
+2,Electrical Engineering,OPEN,All,1,2024,99.4863759
+2,Electrical Engineering,SC,All,1,2024,97.7676159
+2,Electrical Engineering,ST,All,1,2024,91.6275203
+2,Electrical Engineering,OBC,All,1,2024,99.3451981
+2,Electrical Engineering,EWS,All,1,2024,99.0691489
+2,Electrical Engineering,TFWS,All,1,2024,99.3129866
+2,Electrical Engineering,EWS,All,1,2024,98.8358603
+2,Manufacturing Science and Engineering,OPEN,All,1,2024,98.6602671
+2,Manufacturing Science and Engineering,SC,All,1,2024,94.303005
+2,Manufacturing Science and Engineering,ST,All,1,2024,83.1469549
+2,Manufacturing Science and Engineering,OBC,All,1,2024,98.0867461
+2,Manufacturing Science and Engineering,EWS,All,1,2024,98.1833299
+2,Manufacturing Science and Engineering,TFWS,All,1,2024,97.859073
+2,Manufacturing Science and Engineering,EWS,All,1,2024,96.3424669
+2,Metallurgy and Material Technology,OPEN,All,1,2024,97.8806679
+2,Metallurgy and Material Technology,SC,All,1,2024,92.5368222
+2,Metallurgy and Material Technology,ST,All,1,2024,74.2767378
+2,Metallurgy and Material Technology,OBC,All,1,2024,97.6386926
+2,Metallurgy and Material Technology,EWS,All,1,2024,97.1295005
+2,Metallurgy and Material Technology,TFWS,All,1,2024,97.6037124
+2,Metallurgy and Material Technology,EWS,All,1,2024,93.7092583

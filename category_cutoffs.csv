@@ -1,0 +1,384 @@
+College,Branch,Category,Cutoff
+"Government College of Engineering, Amravati",Civil Engineering,OPEN,88.5013511
+"Government College of Engineering, Amravati",Civil Engineering,SC,77.8445199
+"Government College of Engineering, Amravati",Civil Engineering,ST,65.8812284
+"Government College of Engineering, Amravati",Civil Engineering,OBC,85.3822102
+"Government College of Engineering, Amravati",Civil Engineering,EWS,75.3516004
+"Government College of Engineering, Amravati",Civil Engineering,TFWS,85.5352459
+"Government College of Engineering, Amravati",Civil Engineering,EWS,66.1855163
+"Government College of Engineering, Chhatrapati Sambhajinagar",Civil Engineering,OPEN,88.5551879
+"Government College of Engineering, Chhatrapati Sambhajinagar",Civil Engineering,SC,80.7840564
+"Government College of Engineering, Chhatrapati Sambhajinagar",Civil Engineering,ST,63.5258359
+"Government College of Engineering, Chhatrapati Sambhajinagar",Civil Engineering,OBC,85.9711131
+"Government College of Engineering, Chhatrapati Sambhajinagar",Civil Engineering,EWS,85.2662319
+"Government College of Engineering, Chhatrapati Sambhajinagar",Civil Engineering,TFWS,89.1373005
+"Government College of Engineering, Chhatrapati Sambhajinagar",Civil Engineering,EWS,83.5013309
+"Government College of Engineering, Chhatrapati Sambhajinagar",Computer Science and Engineering,OPEN,97.3975823
+"Government College of Engineering, Chhatrapati Sambhajinagar",Computer Science and Engineering,SC,92.9153295
+"Government College of Engineering, Chhatrapati Sambhajinagar",Computer Science and Engineering,ST,78.1973837
+"Government College of Engineering, Chhatrapati Sambhajinagar",Computer Science and Engineering,OBC,97.0583395
+"Government College of Engineering, Chhatrapati Sambhajinagar",Computer Science and Engineering,EWS,96.2756986
+"Government College of Engineering, Chhatrapati Sambhajinagar",Computer Science and Engineering,TFWS,98.5949295
+"Government College of Engineering, Chhatrapati Sambhajinagar",Computer Science and Engineering,EWS,95.9986676
+"Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded",Information Technology,OPEN,95.3015716
+"Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded",Information Technology,SC,90.8626784
+"Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded",Information Technology,ST,63.5258359
+"Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded",Information Technology,OBC,95.1961436
+"Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded",Information Technology,EWS,94.7573875
+"Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded",Information Technology,TFWS,95.6863888
+"Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded",Information Technology,EWS,94.689576
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Civil Engineering,OPEN,98.3309085
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Civil Engineering,SC,93.4557596
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Civil Engineering,ST,83.5369475
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Civil Engineering,OBC,97.7676159
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Civil Engineering,EWS,96.3738709
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Civil Engineering,TFWS,97.9793081
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Civil Engineering,EWS,96.8688845
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Computer Engineering,OPEN,99.9641545
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Computer Engineering,SC,99.3776269
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Computer Engineering,ST,96.7627992
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Computer Engineering,OBC,99.9034587
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Computer Engineering,EWS,99.7826622
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Computer Engineering,TFWS,99.9408384
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Computer Engineering,EWS,99.8213098
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Information Technology,OPEN,99.9197093
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Information Technology,SC,99.0400668
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Information Technology,ST,95.5117816
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Information Technology,OBC,99.7548103
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Information Technology,EWS,99.5532662
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Information Technology,TFWS,99.87006
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Information Technology,EWS,99.7239669
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electrical Engineering,OPEN,99.3618088
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electrical Engineering,SC,96.7466861
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electrical Engineering,ST,86.8244074
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electrical Engineering,OBC,99.1278953
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electrical Engineering,EWS,98.0817663
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electrical Engineering,TFWS,99.2536701
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electrical Engineering,EWS,98.6187719
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electronics and Telecommunication Engg,OPEN,99.7239669
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electronics and Telecommunication Engg,SC,97.888875
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electronics and Telecommunication Engg,ST,92.8098753
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electronics and Telecommunication Engg,OBC,99.5366194
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electronics and Telecommunication Engg,EWS,99.2159715
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electronics and Telecommunication Engg,TFWS,99.7811916
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Electronics and Telecommunication Engg,EWS,99.3949682
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Mechanical Engineering,OPEN,99.2311848
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Mechanical Engineering,SC,96.3258356
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Mechanical Engineering,ST,88.7353399
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Mechanical Engineering,OBC,98.8077918
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Mechanical Engineering,EWS,98.0682186
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Mechanical Engineering,TFWS,99.0119265
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Mechanical Engineering,EWS,97.8143197
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Production Engineering[Sandwich],OPEN,98.3335411
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Production Engineering[Sandwich],SC,92.2260059
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Production Engineering[Sandwich],ST,70.6178643
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Production Engineering[Sandwich],OBC,97.4426768
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Production Engineering[Sandwich],EWS,94.46635
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Production Engineering[Sandwich],TFWS,96.761588
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Production Engineering[Sandwich],EWS,94.5541467
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Textile Technology,OPEN,96.5964131
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Textile Technology,SC,89.778798
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Textile Technology,ST,52.9935209
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Textile Technology,OBC,95.649143
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Textile Technology,EWS,93.1131822
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Textile Technology,TFWS,96.6700602
+"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai",Textile Technology,EWS,92.3371011
+"Dr. Babasaheb Ambedkar Technological University, Lonere",Information Technology,OPEN,84.3938885
+"Dr. Babasaheb Ambedkar Technological University, Lonere",Information Technology,SC,74.1162962
+"Dr. Babasaheb Ambedkar Technological University, Lonere",Information Technology,ST,55.3559436
+"Dr. Babasaheb Ambedkar Technological University, Lonere",Information Technology,OBC,81.9801476
+"Dr. Babasaheb Ambedkar Technological University, Lonere",Information Technology,EWS,82.6959019
+"Dr. Babasaheb Ambedkar Technological University, Lonere",Information Technology,TFWS,88.6997043
+"Dr. Babasaheb Ambedkar Technological University, Lonere",Information Technology,EWS,65.722735
+"Vidyalankar Institute of Technology,Wadala, Mumbai",Information Technology,OPEN,96.5413029
+"Vidyalankar Institute of Technology,Wadala, Mumbai",Information Technology,SC,92.8306497
+"Vidyalankar Institute of Technology,Wadala, Mumbai",Information Technology,ST,76.1358545
+"Vidyalankar Institute of Technology,Wadala, Mumbai",Information Technology,OBC,95.8528758
+"Vidyalankar Institute of Technology,Wadala, Mumbai",Information Technology,EWS,95.507349
+"Vidyalankar Institute of Technology,Wadala, Mumbai",Information Technology,TFWS,97.2978705
+"Yeshwantrao Chavan College of Engineering,Wanadongri, Nagpur",Computer Science and Engineering,OPEN,95.033389
+"Yeshwantrao Chavan College of Engineering,Wanadongri, Nagpur",Computer Science and Engineering,SC,92.2260059
+"Yeshwantrao Chavan College of Engineering,Wanadongri, Nagpur",Computer Science and Engineering,ST,79.4055287
+"Yeshwantrao Chavan College of Engineering,Wanadongri, Nagpur",Computer Science and Engineering,OBC,94.7536895
+"Yeshwantrao Chavan College of Engineering,Wanadongri, Nagpur",Computer Science and Engineering,EWS,88.7353399
+"Yeshwantrao Chavan College of Engineering,Wanadongri, Nagpur",Computer Science and Engineering,TFWS,96.6529259
+"Government College of Engineering, Jalgaon",Computer Engineering,OPEN,92.33546
+"Government College of Engineering, Jalgaon",Computer Engineering,SC,86.2308451
+"Government College of Engineering, Jalgaon",Computer Engineering,ST,67.6158803
+"Government College of Engineering, Jalgaon",Computer Engineering,OBC,92.1947909
+"Government College of Engineering, Jalgaon",Computer Engineering,EWS,86.6547892
+"Government College of Engineering, Jalgaon",Computer Engineering,TFWS,94.0242686
+"Government College of Engineering, Jalgaon",Computer Engineering,EWS,85.8632396
+"Government College of Engineering, Karad",Civil Engineering,OPEN,92.8098753
+"Government College of Engineering, Karad",Civil Engineering,SC,80.003358
+"Government College of Engineering, Karad",Civil Engineering,ST,60.1291862
+"Government College of Engineering, Karad",Civil Engineering,OBC,90.3847828
+"Government College of Engineering, Karad",Civil Engineering,EWS,91.5509861
+"Government College of Engineering, Karad",Civil Engineering,TFWS,94.5227112
+"Government College of Engineering, Karad",Civil Engineering,EWS,86.7139959
+"Government College of Engineering, Karad",Information Technology,OPEN,97.1866689
+"Government College of Engineering, Karad",Information Technology,SC,91.6093015
+"Government College of Engineering, Karad",Information Technology,ST,76.1358545
+"Government College of Engineering, Karad",Information Technology,OBC,96.5185052
+"Government College of Engineering, Karad",Information Technology,EWS,96.5111495
+"Government College of Engineering, Karad",Information Technology,TFWS,97.6886302
+"Government College of Engineering, Karad",Information Technology,EWS,95.7154137
+"Government College of Engineering, Karad",Electronics and Telecommunication Engg,OPEN,95.5827675
+"Government College of Engineering, Karad",Electronics and Telecommunication Engg,SC,88.5013511
+"Government College of Engineering, Karad",Electronics and Telecommunication Engg,ST,66.8404462
+"Government College of Engineering, Karad",Electronics and Telecommunication Engg,OBC,95.0167998
+"Government College of Engineering, Karad",Electronics and Telecommunication Engg,EWS,95.4078524
+"Government College of Engineering, Karad",Electronics and Telecommunication Engg,TFWS,90.0724101
+"Government College of Engineering, Karad",Mechanical Engineering,OPEN,94.115178
+"Government College of Engineering, Karad",Mechanical Engineering,SC,84.5114907
+"Government College of Engineering, Karad",Mechanical Engineering,ST,16.3513698
+"Government College of Engineering, Karad",Mechanical Engineering,OBC,91.5400668
+"Government College of Engineering, Karad",Mechanical Engineering,EWS,93.4923537
+"Government College of Engineering, Karad",Mechanical Engineering,TFWS,95.96572
+"Government College of Engineering, Karad",Mechanical Engineering,EWS,88.7353399
+"Walchand College of Engineering, Sangli",Civil Engineering,OPEN,96.7460416
+"Walchand College of Engineering, Sangli",Civil Engineering,SC,90.5124049
+"Walchand College of Engineering, Sangli",Civil Engineering,ST,79.0646435
+"Walchand College of Engineering, Sangli",Civil Engineering,OBC,95.7445909
+"Walchand College of Engineering, Sangli",Civil Engineering,EWS,96.0627006
+"Walchand College of Engineering, Sangli",Civil Engineering,TFWS,97.0696299
+"Walchand College of Engineering, Sangli",Civil Engineering,EWS,95.1653374
+"Walchand College of Engineering, Sangli",Civil Engineering,OPEN,98.1506878
+"Walchand College of Engineering, Sangli",Civil Engineering,SC,94.163061
+"Walchand College of Engineering, Sangli",Civil Engineering,ST,56.5649954
+"Walchand College of Engineering, Sangli",Civil Engineering,OBC,97.6644641
+"Walchand College of Engineering, Sangli",Civil Engineering,EWS,97.9679189
+"Walchand College of Engineering, Sangli",Information Technology,OPEN,99.156313
+"Walchand College of Engineering, Sangli",Information Technology,SC,96.4315718
+"Walchand College of Engineering, Sangli",Information Technology,ST,86.8553381
+"Walchand College of Engineering, Sangli",Information Technology,OBC,99.1068447
+"Walchand College of Engineering, Sangli",Information Technology,EWS,98.9444814
+"Walchand College of Engineering, Sangli",Information Technology,TFWS,99.2276696
+"Walchand College of Engineering, Sangli",Information Technology,EWS,98.8077918
+"Walchand College of Engineering, Sangli",Information Technology,OPEN,98.8801555
+"Walchand College of Engineering, Sangli",Information Technology,SC,95.5544287
+"Walchand College of Engineering, Sangli",Information Technology,ST,80.4298831
+"Walchand College of Engineering, Sangli",Information Technology,OBC,98.8209939
+"Walchand College of Engineering, Sangli",Information Technology,EWS,98.7615842
+"Walchand College of Engineering, Sangli",Information Technology,EWS,98.35843
+"Walchand College of Engineering, Sangli",Electronics Engineering,OPEN,98.7367021
+"Walchand College of Engineering, Sangli",Electronics Engineering,SC,93.9913601
+"Walchand College of Engineering, Sangli",Electronics Engineering,ST,70.889365
+"Walchand College of Engineering, Sangli",Electronics Engineering,OBC,98.4634805
+"Walchand College of Engineering, Sangli",Electronics Engineering,EWS,98.4265442
+"Walchand College of Engineering, Sangli",Electronics Engineering,TFWS,98.7478497
+"Walchand College of Engineering, Sangli",Electronics Engineering,EWS,98.167387
+"Walchand College of Engineering, Sangli",Mechanical Engineering,OPEN,97.714849
+"Walchand College of Engineering, Sangli",Mechanical Engineering,SC,92.1947909
+"Walchand College of Engineering, Sangli",Mechanical Engineering,ST,76.2466193
+"Walchand College of Engineering, Sangli",Mechanical Engineering,OBC,97.5067159
+"Walchand College of Engineering, Sangli",Mechanical Engineering,EWS,97.1295005
+"Walchand College of Engineering, Sangli",Mechanical Engineering,TFWS,98.2339153
+"Walchand College of Engineering, Sangli",Mechanical Engineering,EWS,96.3500312
+"Walchand College of Engineering, Sangli",Mechanical Engineering,OPEN,98.7117151
+"Walchand College of Engineering, Sangli",Mechanical Engineering,SC,95.2642117
+"Walchand College of Engineering, Sangli",Mechanical Engineering,ST,77.8250739
+"Walchand College of Engineering, Sangli",Mechanical Engineering,OBC,98.574101
+"Walchand College of Engineering, Sangli",Mechanical Engineering,EWS,98.4966052
+"Walchand College of Engineering, Sangli",Mechanical Engineering,EWS,97.9719902
+"Progressive Education Society's Modern College of Engineering, Pune",Artificial Intelligence and Machine Learning,OPEN,94.163061
+"Progressive Education Society's Modern College of Engineering, Pune",Artificial Intelligence and Machine Learning,SC,87.1298889
+"Progressive Education Society's Modern College of Engineering, Pune",Artificial Intelligence and Machine Learning,ST,28.7003692
+"Progressive Education Society's Modern College of Engineering, Pune",Artificial Intelligence and Machine Learning,OBC,93.9721727
+"Progressive Education Society's Modern College of Engineering, Pune",Artificial Intelligence and Machine Learning,EWS,93.284975
+"Progressive Education Society's Modern College of Engineering, Pune",Artificial Intelligence and Machine Learning,TFWS,87.2784734
+"Jaywant Shikshan Prasarak Mandal's,Rajarshi Shahu College of Engineering, Tathawade, Pune",Civil Engineering,OPEN,84.524207
+"Jaywant Shikshan Prasarak Mandal's,Rajarshi Shahu College of Engineering, Tathawade, Pune",Civil Engineering,SC,68.9053056
+"Jaywant Shikshan Prasarak Mandal's,Rajarshi Shahu College of Engineering, Tathawade, Pune",Civil Engineering,ST,36.9291471
+"Jaywant Shikshan Prasarak Mandal's,Rajarshi Shahu College of Engineering, Tathawade, Pune",Civil Engineering,OBC,78.9120215
+"Jaywant Shikshan Prasarak Mandal's,Rajarshi Shahu College of Engineering, Tathawade, Pune",Civil Engineering,EWS,77.7634641
+"Jaywant Shikshan Prasarak Mandal's,Rajarshi Shahu College of Engineering, Tathawade, Pune",Civil Engineering,TFWS,87.0844527
+"Jaywant Shikshan Prasarak Mandal's,Rajarshi Shahu College of Engineering, Tathawade, Pune",Civil Engineering,EWS,70.5215521
+"MIT Academy of Engineering,Alandi, Pune",Civil Engineering,OPEN,88.1925789
+"MIT Academy of Engineering,Alandi, Pune",Civil Engineering,SC,71.7682877
+"MIT Academy of Engineering,Alandi, Pune",Civil Engineering,ST,60.2294112
+"MIT Academy of Engineering,Alandi, Pune",Civil Engineering,OBC,83.5013309
+"MIT Academy of Engineering,Alandi, Pune",Civil Engineering,EWS,83.8465891
+"MIT Academy of Engineering,Alandi, Pune",Civil Engineering,TFWS,90.2977118
+"MIT Academy of Engineering,Alandi, Pune",Civil Engineering,EWS,66.4751458
+"MIT Academy of Engineering,Alandi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),OPEN,95.4728747
+"MIT Academy of Engineering,Alandi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),SC,91.7849899
+"MIT Academy of Engineering,Alandi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),ST,62.795808
+"MIT Academy of Engineering,Alandi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),OBC,95.2773852
+"MIT Academy of Engineering,Alandi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),EWS,94.0242686
+"MIT Academy of Engineering,Alandi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),TFWS,96.3476712
+"MIT Academy of Engineering,Alandi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),EWS,90.8331157
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Civil Engineering,OPEN,95.2921536
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Civil Engineering,SC,87.1564824
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Civil Engineering,ST,72.7750912
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Civil Engineering,OBC,93.9014758
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Civil Engineering,EWS,93.6359026
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Civil Engineering,TFWS,95.7198609
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Civil Engineering,EWS,87.4749583
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Computer Engineering,OPEN,98.1913455
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Computer Engineering,SC,94.7573875
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Computer Engineering,ST,78.4507504
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Computer Engineering,OBC,97.9963795
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Computer Engineering,EWS,97.7253043
+"Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",Computer Engineering,EWS,97.1906085
+"Indira College of Engineering & Management, Pune",Artificial Intelligence and Data Science,OPEN,89.3223371
+"Indira College of Engineering & Management, Pune",Artificial Intelligence and Data Science,SC,82.7820291
+"Indira College of Engineering & Management, Pune",Artificial Intelligence and Data Science,OBC,88.2040568
+"Indira College of Engineering & Management, Pune",Artificial Intelligence and Data Science,EWS,89.1945571
+"Indira College of Engineering & Management, Pune",Artificial Intelligence and Data Science,TFWS,91.6345444
+"Indira College of Engineering & Management, Pune",Artificial Intelligence and Data Science,EWS,78.5613347
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Robotics and Automation,OPEN,80.2743712
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Robotics and Automation,SC,52.5184688
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Robotics and Automation,OBC,67.8622856
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Robotics and Automation,EWS,75.1972801
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Robotics and Automation,TFWS,87.920678
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Robotics and Automation,EWS,72.7750912
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Engineering,OPEN,93.2547779
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Engineering,SC,83.5369475
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Engineering,OBC,91.491173
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Engineering,EWS,92.9153295
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Engineering,TFWS,96.2034445
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Engineering,EWS,90.8331157
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Electrical Engineering,OPEN,84.5114907
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Electrical Engineering,SC,71.3988776
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Electrical Engineering,OBC,80.7840564
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Electrical Engineering,EWS,84.1907754
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Electrical Engineering,TFWS,90.1066152
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Electrical Engineering,EWS,80.3003309
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Science and Information Technology,OPEN,92.3221052
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Science and Information Technology,SC,81.4024523
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Science and Information Technology,ST,54.0859766
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Science and Information Technology,OBC,90.3847828
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Science and Information Technology,EWS,92.2260059
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Science and Information Technology,TFWS,95.2915264
+"K. E. Society's Rajarambapu Institute of Technology, Walwa, Sangli",Computer Science and Information Technology,EWS,89.1373005
+"Shri Vithal Education and Research Institute's College of Engineering, Pandharpur",Electrical Engineering,OPEN,75.3516004
+"Shri Vithal Education and Research Institute's College of Engineering, Pandharpur",Electrical Engineering,SC,65.5509182
+"Shri Vithal Education and Research Institute's College of Engineering, Pandharpur",Electrical Engineering,OBC,70.5008347
+"Shri Vithal Education and Research Institute's College of Engineering, Pandharpur",Electrical Engineering,EWS,75.2159961
+"Shri Vithal Education and Research Institute's College of Engineering, Pandharpur",Electrical Engineering,TFWS,83.5380246
+"Shri Vithal Education and Research Institute's College of Engineering, Pandharpur",Electrical Engineering,EWS,35.3791065
+"Dattajirao Kadam Technical Education Society's Textile & Engineering Institute, Ichalkaranji.",Artificial Intelligence (AI) and Data Science,OPEN,88.890236
+"Dattajirao Kadam Technical Education Society's Textile & Engineering Institute, Ichalkaranji.",Artificial Intelligence (AI) and Data Science,SC,68.9053056
+"Dattajirao Kadam Technical Education Society's Textile & Engineering Institute, Ichalkaranji.",Artificial Intelligence (AI) and Data Science,OBC,87.3711769
+"Dattajirao Kadam Technical Education Society's Textile & Engineering Institute, Ichalkaranji.",Artificial Intelligence (AI) and Data Science,EWS,88.1886477
+"Dattajirao Kadam Technical Education Society's Textile & Engineering Institute, Ichalkaranji.",Artificial Intelligence (AI) and Data Science,TFWS,93.8492553
+"Dattajirao Kadam Technical Education Society's Textile & Engineering Institute, Ichalkaranji.",Artificial Intelligence (AI) and Data Science,EWS,87.8152279
+"D.Y. Patil College of Engineering and Technology, Kolhapur",Computer Science and Engineering,OPEN,88.1925789
+"D.Y. Patil College of Engineering and Technology, Kolhapur",Computer Science and Engineering,SC,75.5247196
+"D.Y. Patil College of Engineering and Technology, Kolhapur",Computer Science and Engineering,ST,1.7106294
+"D.Y. Patil College of Engineering and Technology, Kolhapur",Computer Science and Engineering,OBC,85.0982359
+"D.Y. Patil College of Engineering and Technology, Kolhapur",Computer Science and Engineering,EWS,87.4969245
+"D.Y. Patil College of Engineering and Technology, Kolhapur",Computer Science and Engineering,TFWS,91.5509861
+"D.Y. Patil College of Engineering and Technology, Kolhapur",Computer Science and Engineering,EWS,81.7098306
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Computer Science and Business Systems,OPEN,90.8331157
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Computer Science and Business Systems,SC,80.7840564
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Computer Science and Business Systems,OBC,89.1051648
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Computer Science and Business Systems,EWS,90.3485031
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Computer Science and Business Systems,TFWS,93.5406895
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Computer Science and Business Systems,EWS,83.6467428
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Electrical Engineering,OPEN,88.0535835
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Electrical Engineering,SC,73.4468855
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Electrical Engineering,OBC,85.0743746
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Electrical Engineering,EWS,88.0209851
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Electrical Engineering,TFWS,93.0070517
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Electrical Engineering,EWS,85.5352459
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Computer Science and Engineering(Artificial Intelligence and Machine Learning),OPEN,93.9032684
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Computer Science and Engineering(Artificial Intelligence and Machine Learning),SC,85.3822102
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Computer Science and Engineering(Artificial Intelligence and Machine Learning),OBC,91.8585895
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Computer Science and Engineering(Artificial Intelligence and Machine Learning),EWS,93.1282478
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Computer Science and Engineering(Artificial Intelligence and Machine Learning),TFWS,95.8373747
+"Kolhapur Institute of Technology's College of Engineering(Autonomous), Kolhapur",Computer Science and Engineering(Artificial Intelligence and Machine Learning),EWS,90.6756878
+"Tatyasaheb Kore Institute of Engineering and Technology, Warananagar",Computer Science and Engineering,OPEN,83.5013309
+"Tatyasaheb Kore Institute of Engineering and Technology, Warananagar",Computer Science and Engineering,SC,67.5033807
+"Tatyasaheb Kore Institute of Engineering and Technology, Warananagar",Computer Science and Engineering,OBC,76.1358545
+"Tatyasaheb Kore Institute of Engineering and Technology, Warananagar",Computer Science and Engineering,EWS,82.7820291
+"Tatyasaheb Kore Institute of Engineering and Technology, Warananagar",Computer Science and Engineering,TFWS,89.2835379
+"Tatyasaheb Kore Institute of Engineering and Technology, Warananagar",Computer Science and Engineering,EWS,75.0114283
+Pune Institute of Computer Technology,Artificial Intelligence (AI) and Data Science,OPEN,99.5636454
+Pune Institute of Computer Technology,Artificial Intelligence (AI) and Data Science,SC,97.7253043
+Pune Institute of Computer Technology,Artificial Intelligence (AI) and Data Science,ST,90.8909574
+Pune Institute of Computer Technology,Artificial Intelligence (AI) and Data Science,OBC,99.5366194
+Pune Institute of Computer Technology,Artificial Intelligence (AI) and Data Science,EWS,99.3331717
+Pune Institute of Computer Technology,Artificial Intelligence (AI) and Data Science,TFWS,99.6492563
+Pune Institute of Computer Technology,Artificial Intelligence (AI) and Data Science,EWS,99.1773309
+Pune Institute of Computer Technology,Electronics and Computer Engineering,OPEN,99.4532554
+Pune Institute of Computer Technology,Electronics and Computer Engineering,SC,97.2109533
+Pune Institute of Computer Technology,Electronics and Computer Engineering,ST,90.3308397
+Pune Institute of Computer Technology,Electronics and Computer Engineering,OBC,99.3392345
+Pune Institute of Computer Technology,Electronics and Computer Engineering,EWS,98.9318718
+Pune Institute of Computer Technology,Electronics and Computer Engineering,TFWS,99.4940056
+Pune Institute of Computer Technology,Electronics and Computer Engineering,EWS,99.0798896
+"Dr. D. Y. Patil Pratishthan's D.Y.Patil College of Engineering Akurdi, Pune",Robotics and Automation,OPEN,94.8378933
+"Dr. D. Y. Patil Pratishthan's D.Y.Patil College of Engineering Akurdi, Pune",Robotics and Automation,SC,88.1886477
+"Dr. D. Y. Patil Pratishthan's D.Y.Patil College of Engineering Akurdi, Pune",Robotics and Automation,ST,32.0977394
+"Dr. D. Y. Patil Pratishthan's D.Y.Patil College of Engineering Akurdi, Pune",Robotics and Automation,OBC,93.9032684
+"Dr. D. Y. Patil Pratishthan's D.Y.Patil College of Engineering Akurdi, Pune",Robotics and Automation,EWS,94.1387762
+"Dr. D. Y. Patil Pratishthan's D.Y.Patil College of Engineering Akurdi, Pune",Robotics and Automation,TFWS,95.4632721
+"Dr. D. Y. Patil Pratishthan's D.Y.Patil College of Engineering Akurdi, Pune",Robotics and Automation,EWS,91.5400668
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Instrumentation and Control Engineering,OPEN,94.4433332
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Instrumentation and Control Engineering,SC,86.2190813
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Instrumentation and Control Engineering,ST,21.472809
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Instrumentation and Control Engineering,OBC,92.9711565
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Instrumentation and Control Engineering,EWS,91.1978661
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Instrumentation and Control Engineering,TFWS,94.8378933
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Instrumentation and Control Engineering,EWS,87.4495947
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),OPEN,98.3388982
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),SC,93.9958778
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),ST,78.1973837
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),OBC,98.1506878
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),EWS,97.4418041
+"Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",Computer Science and Engineering(Artificial Intelligence and Machine Learning),TFWS,98.4474421
+"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",Information Technology,OPEN,91.9365609
+"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",Information Technology,SC,85.3426422
+"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",Information Technology,OBC,91.6275203
+"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",Information Technology,EWS,91.7849899
+"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",Information Technology,TFWS,93.0771189
+"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",Information Technology,EWS,84.5942451
+"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",Electronics and Telecommunication Engg,OPEN,87.5123219
+"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",Electronics and Telecommunication Engg,SC,76.7300255
+"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",Electronics and Telecommunication Engg,OBC,86.8553381
+"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",Electronics and Telecommunication Engg,EWS,87.4495947
+"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",Electronics and Telecommunication Engg,TFWS,92.7090329
+"Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",Electronics and Telecommunication Engg,EWS,80.0615027
+"Zeal Education Society's Zeal College of Engineering & Reserch, Narhe, Pune",Information Technology,OPEN,85.9343121
+"Zeal Education Society's Zeal College of Engineering & Reserch, Narhe, Pune",Information Technology,SC,76.4789025
+"Zeal Education Society's Zeal College of Engineering & Reserch, Narhe, Pune",Information Technology,OBC,85.2125768
+"Zeal Education Society's Zeal College of Engineering & Reserch, Narhe, Pune",Information Technology,EWS,84.5731157
+"Zeal Education Society's Zeal College of Engineering & Reserch, Narhe, Pune",Information Technology,TFWS,87.5899987
+"Zeal Education Society's Zeal College of Engineering & Reserch, Narhe, Pune",Information Technology,EWS,70.4092512
+COEP Technological University,Civil Engineering,OPEN,98.4718166
+COEP Technological University,Civil Engineering,SC,94.2401197
+COEP Technological University,Civil Engineering,ST,86.9353148
+COEP Technological University,Civil Engineering,OBC,98.0509496
+COEP Technological University,Civil Engineering,EWS,97.7963272
+COEP Technological University,Civil Engineering,TFWS,98.4844069
+COEP Technological University,Civil Engineering,EWS,97.4012008
+COEP Technological University,Robotics and Artificial Intelligence,OPEN,99.7949643
+COEP Technological University,Robotics and Artificial Intelligence,SC,98.4469443
+COEP Technological University,Robotics and Artificial Intelligence,ST,95.70302
+COEP Technological University,Robotics and Artificial Intelligence,OBC,99.7755891
+COEP Technological University,Robotics and Artificial Intelligence,EWS,99.5636454
+COEP Technological University,Robotics and Artificial Intelligence,TFWS,99.7709341
+COEP Technological University,Robotics and Artificial Intelligence,EWS,99.4188513
+COEP Technological University,Electrical Engineering,OPEN,99.4863759
+COEP Technological University,Electrical Engineering,SC,97.7676159
+COEP Technological University,Electrical Engineering,ST,91.6275203
+COEP Technological University,Electrical Engineering,OBC,99.3451981
+COEP Technological University,Electrical Engineering,EWS,99.0691489
+COEP Technological University,Electrical Engineering,TFWS,99.3129866
+COEP Technological University,Electrical Engineering,EWS,98.8358603
+COEP Technological University,Manufacturing Science and Engineering,OPEN,98.6602671
+COEP Technological University,Manufacturing Science and Engineering,SC,94.303005
+COEP Technological University,Manufacturing Science and Engineering,ST,83.1469549
+COEP Technological University,Manufacturing Science and Engineering,OBC,98.0867461
+COEP Technological University,Manufacturing Science and Engineering,EWS,98.1833299
+COEP Technological University,Manufacturing Science and Engineering,TFWS,97.859073
+COEP Technological University,Manufacturing Science and Engineering,EWS,96.3424669
+COEP Technological University,Metallurgy and Material Technology,OPEN,97.8806679
+COEP Technological University,Metallurgy and Material Technology,SC,92.5368222
+COEP Technological University,Metallurgy and Material Technology,ST,74.2767378
+COEP Technological University,Metallurgy and Material Technology,OBC,97.6386926
+COEP Technological University,Metallurgy and Material Technology,EWS,97.1295005
+COEP Technological University,Metallurgy and Material Technology,TFWS,97.6037124
+COEP Technological University,Metallurgy and Material Technology,EWS,93.7092583
